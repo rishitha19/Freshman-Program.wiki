@@ -1,0 +1,1 @@
+Hi! My name is Rishitha and I’m a freshman intending on majoring in computer science. I am currently working with the Plant Operations Smartphone Tracker subteam in Apps & Algorithms and I am excited to be a part of AguaClara!
